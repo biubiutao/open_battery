@@ -1,26 +1,7 @@
-name: Flutter
-
-on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
-        with:
-          channel: 'stable'
-
-      - name: Install dependencies
-        run: flutter pub get
-
-      - name: Analyze project source
-        run: flutter analyze
-        
-      - name: Run tests
-        run: flutter test
+- name: automated-build-android-app-with-github-action
+  # You may pin to the exact commit or the version.
+  # uses: amirisback/automated-build-android-app-with-github-action@14c4bc944c8fd9ce086b9c0dc2eabaf93471e95a
+  uses: amirisback/automated-build-android-app-with-github-action@2.2.7
+  with:
+    # Input to use
+    myInput: # optional, default is world
